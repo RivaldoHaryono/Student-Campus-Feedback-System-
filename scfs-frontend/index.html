@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login - Student Campus Feedback System</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body data-root="">
+
+  <main class="auth-wrapper">
+    <h1 class="auth-title">Student Campus Feedback System</h1>
+
+    <div class="panel">
+      <h2>Login</h2>
+
+      <div id="form-error" class="form-error hidden"></div>
+
+      <form id="login-form" novalidate>
+        <div class="field">
+          <label for="username">Username</label>
+          <input type="text" id="username" autocomplete="username">
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input type="password" id="password" autocomplete="current-password">
+        </div>
+        <button type="submit" class="btn btn-primary" id="login-button">Login</button>
+      </form>
+    </div>
+
+    <p class="auth-footer muted">
+      New student? <a href="register.html">Register here</a>
+    </p>
+  </main>
+
+  <script src="js/api/config.js"></script>
+  <script src="js/api/mockData.js"></script>
+  <script src="js/api/authApi.js"></script>
+  <script src="js/components/layout.js"></script>
+  <script src="js/pages/login.js"></script>
+</body>
+</html>

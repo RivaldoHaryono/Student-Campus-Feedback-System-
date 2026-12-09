@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feedback Detail - Student Campus Feedback System</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+</head>
+<body data-root="../">
+
+  <div id="app-header"></div>
+
+  <main class="container main">
+    <p><a class="btn btn-small" href="feedback.html">Back</a></p>
+
+    <div id="detail-error" class="form-error hidden"></div>
+
+    <div id="content" class="hidden">
+
+      <p>
+        <button type="button" class="btn btn-small" id="edit-button">Edit feedback</button>
+        <button type="button" class="btn btn-small btn-danger" id="delete-button">Delete feedback</button>
+      </p>
+
+      <!-- Feedback details, progress bar and replies -->
+      <div class="panel" id="detail"></div>
+
+      <!-- Edit Feedback (hidden until "Edit feedback" is clicked) -->
+      <div class="panel hidden" id="edit-panel">
+        <h3>Edit feedback</h3>
+        <form id="edit-form" novalidate>
+          <div class="field">
+            <label for="edit-category">Category</label>
+            <select id="edit-category"></select>
+          </div>
+          <div class="field">
+            <label for="edit-title">Title</label>
+            <input type="text" id="edit-title" maxlength="100">
+          </div>
+          <div class="field">
+            <label for="edit-description">Description</label>
+            <textarea id="edit-description"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" id="edit-save">Save changes</button>
+          <button type="button" class="btn" id="edit-cancel">Cancel</button>
+        </form>
+      </div>
+
+      <!-- Update Status Progress -->
+      <div class="panel">
+        <form id="status-form">
+          <div class="field">
+            <label for="status">Status</label>
+            <select id="status"></select>
+          </div>
+          <button type="submit" class="btn btn-primary" id="status-button">Update status</button>
+        </form>
+      </div>
+
+      <!-- Reply Feedback -->
+      <div class="panel">
+        <form id="reply-form" novalidate>
+          <div class="field">
+            <label for="reply-text">Reply</label>
+            <textarea id="reply-text"></textarea>
+          </div>
+          <div id="reply-error" class="field-error hidden"></div>
+          <button type="submit" class="btn btn-primary" id="reply-button">Send reply</button>
+        </form>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="../js/api/config.js"></script>
+  <script src="../js/api/mockData.js"></script>
+  <script src="../js/api/authApi.js"></script>
+  <script src="../js/api/categoryApi.js"></script>
+  <script src="../js/api/feedbackApi.js"></script>
+  <script src="../js/api/replyApi.js"></script>
+  <script src="../js/components/layout.js"></script>
+  <script src="../js/pages/admin-feedback-detail.js"></script>
+</body>
+</html>

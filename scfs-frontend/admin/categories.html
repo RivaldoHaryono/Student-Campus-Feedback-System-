@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manage Categories - Student Campus Feedback System</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+</head>
+<body data-root="../">
+
+  <div id="app-header"></div>
+
+  <main class="container main">
+    <h2>Manage categories</h2>
+
+    <!-- Add Category -->
+    <div class="panel">
+      <form id="add-form" novalidate>
+        <div class="field">
+          <label for="new-name">New category name</label>
+          <input type="text" id="new-name" maxlength="50">
+        </div>
+        <div id="add-error" class="field-error hidden"></div>
+        <button type="submit" class="btn btn-primary" id="add-button">Add category</button>
+      </form>
+    </div>
+
+    <div id="categories-error" class="form-error hidden"></div>
+    <div id="categories-list" class="list">
+      <div class="empty">Loading...</div>
+    </div>
+  </main>
+
+  <script src="../js/api/config.js"></script>
+  <script src="../js/api/mockData.js"></script>
+  <script src="../js/api/authApi.js"></script>
+  <script src="../js/api/categoryApi.js"></script>
+  <script src="../js/components/layout.js"></script>
+  <script src="../js/pages/admin-categories.js"></script>
+</body>
+</html>
